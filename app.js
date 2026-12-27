@@ -6,7 +6,7 @@
  * When empty, visitors still immediately unlock the free PDF with zero broken UX.
  */
 const LEAD_CONFIG = {
-  EMAIL_ENDPOINT: "", // e.g. "https://formspree.io/f/xxxxxxxx"
+  EMAIL_ENDPOINT: "https://formspree.io/f/meakvyol",
 };
 
 document.addEventListener("DOMContentLoaded", () => {

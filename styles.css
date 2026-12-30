@@ -215,6 +215,33 @@ h1 span { color: var(--gold); }
 }
 .btn-outline:hover { background: var(--gold); color: #071923; text-decoration: none; }
 
+.review-callout {
+  margin-top: 38px;
+  padding: 24px 22px;
+  border-radius: 16px;
+  background: rgba(13, 37, 51, 0.9);
+  border: 1.5px solid var(--border);
+  text-align: center;
+}
+.review-callout h2 {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.review-callout p {
+  font-size: 0.94rem;
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 auto 16px;
+}
+.review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
 footer {
   margin-top: 48px;
   padding-top: 20px;
